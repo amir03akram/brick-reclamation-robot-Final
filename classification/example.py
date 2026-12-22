@@ -7,7 +7,7 @@ End-to-end example in teams simulator: drop a pile, inspect bricks exactly as th
 
 Needs wrist_best.pt and spin_best.pt in this folder (see README.md), plus: pip install -r classification/requirements.txt
 
-
+"""
 import argparse, json, os, sys
 
 import torch, torchvision  # noqa: F401  (import before mujoco: on some Linux setups the other order crashes)
